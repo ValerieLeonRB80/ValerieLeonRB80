@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi there, I'm ValerieLeonRB80 💡
 
-<!--
-**ValerieLeonRB80/ValerieLeonRB80** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer engineering student · speaks Turkish
 
-Here are some ideas to get you started:
+> Indie hacker | Java & Kotlin. Shipping small and often. Enjoys indie games. 🎯
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- `Julia`
+- `Go & Docker`
+- `Java`
+- `Kotlin`
+- `Lua`
+- `OCaml`
+- `Rust`
+- 💬 Ask me about testing
+- 🔭 Currently building a bot for personal use
+- 📍 Based in Uppsala, Sweden
+- ⚡ I have rewritten this README more than once.
+- 🧪 Exploring web performance
+- 🔨 Building a static site generator
+
+_That's all for now — have a great day._
